@@ -6,7 +6,7 @@
 
 Sysdiagnose Analyzer is a native Mac app that opens an Apple sysdiagnose archive and turns it into a readable report. It looks through crashes, panics, memory pressure, power and sleep, networking, Wi-Fi, Bluetooth, storage, and startup security, then groups what it finds so you can see what the Mac was doing.
 
-Analysis stays on the Mac that opens the file. The app is sandboxed and does not send the archive anywhere.
+Analysis stays on the Mac that opens the file. The app is fully sandboxed, written in Swift and does not send the archive or any data. It is designed to quickly and easily triage a sysdiagnose for your Mac.
 
 <p align="center">
   <img src="images/screenshot.png" alt="Sysdiagnose Analyzer waiting for a sysdiagnose archive" width="860">
